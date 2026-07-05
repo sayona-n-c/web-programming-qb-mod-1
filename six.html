@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Job Registration Form</title>
+    </head>
+    <body>
+        <h1>Job Registration Form</h1>
+        <form action="#" method="post">
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="name" required>
+            <br><br>
+
+            <label for="address">Address:</label>
+            <textarea id="address" name="address" rows="4" cols="30" required></textarea>
+            <br><br>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+            <br><br>
+
+            <label for="contactno">Contact Number:</label>
+            <input type="tel" id="contactno" name="contactno" required>
+            <br><br>
+
+            <label for="dateofbirth">Date of Birth :</label>
+            <input type="date" id="dateofbirth" name="dateofbirth" required>
+            <br><br>
+
+            <label for="gender">Gender:</label>
+            <input type="radio" id="male" name="gender" value="male">
+            <label for="male">Male</label>
+
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female">Female</label>
+
+            <input type="radio" id="others" name="gender" value="others">
+            <label for="others">Others</label>
+            <br><br>
+
+            <label for="areaofinterest">Area Of Interest :</label>
+            <input type="checkbox" id="python" name="areaofinterest" value="python">
+            <label for="python">Python</label>
+            <input type="checkbox" id="java" name="areaofinterest" value="java">
+            <label for="java">Java</label>
+            <input type="checkbox" id="cyber" name="areaofinterest" value="Cyber forensics">
+            <label for="cyber">Cyber Forensics</label>
+            <input type="checkbox" id="web" name="areaofinterest" value="web development">
+            <label for="web">Web Development</label><br><br>
+
+            <label for="experience">Experience</label>
+            <select id="experience" name="experience">
+                <option value="">--select experience--</option>
+                <option value="fresher">Fresher</option>
+                <option value="1-2 years">1-2 years</option>
+                <option value="3-4 years">3-4 years</option>
+                <option value="more than 5 years">More then 5 yeras</option>
+            </select>
+            <br><br>
+
+            <input type="submit" value="submit">
+            <input type="reset" value="reset">
+        </form>
+    </body>
+</html>
